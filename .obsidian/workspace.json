@@ -1,0 +1,234 @@
+{
+  "main": {
+    "id": "ce727d9a96ac201b",
+    "type": "split",
+    "children": [
+      {
+        "id": "63105af7437487b1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "72d77902f24026ca",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "新标签页"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8f6c33c566d2b0de",
+    "type": "split",
+    "children": [
+      {
+        "id": "75bffe107e195c1a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "63cdf8414002e804",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "65a0d46f16bebdc9",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "81011e43deda320b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 267.5
+  },
+  "right": {
+    "id": "afdf57aa1615044b",
+    "type": "split",
+    "children": [
+      {
+        "id": "18d10108cfd64758",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a2de2349bbb8feef",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Manuscript.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Manuscript"
+            }
+          },
+          {
+            "id": "fdadffc72035ec02",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Manuscript.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Manuscript"
+            }
+          },
+          {
+            "id": "684133b69a757e78",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "fa8b73473d082481",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Complex Analysis/Cauchy's Integral Formula and Holomorphic Functions.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Cauchy's Integral Formula and Holomorphic Functions"
+            }
+          },
+          {
+            "id": "af497634775e2ae4",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "63cdf8414002e804",
+  "lastOpenFiles": [
+    "音乐理论探索邪想.md",
+    "面向类型的英语语法/I. 前言.md",
+    "面向类型的英语语法",
+    "Amor et solitudo tandem venit in nihilum.md",
+    "自由派音乐理论学习笔记.md",
+    "抽象代数学习笔记/Galois 理论例题.png",
+    "技巧型工具/差分方程与动力系统.md",
+    "技巧型工具/极值点偏移的隐函数解法.md",
+    "技巧型工具/余面积公式.md",
+    "技巧型工具/形式洛朗级数.md",
+    "技巧型工具/初等算子演算.md",
+    "技巧型工具/初等数论杂谈.md",
+    "Scripts/chord_real_12EDO.wav",
+    "Scripts/chord_neat_fraction.wav",
+    "Untitled.base",
+    "范畴论基础/Yoneda 引理.md",
+    "范畴论基础/范畴的同构与等价.md",
+    "范畴论基础/泛态射与伴随函子.md",
+    "范畴论基础/泛态射与伴随函子.pdf",
+    "范畴论基础/泛态射与伴随函子-1.jpg",
+    "范畴论基础/泛态射与伴随函子-1.jpg.crdownload",
+    "抽象代数学习笔记/域与 Galois 理论.md",
+    "抽象代数学习笔记/环论.md",
+    "抽象代数学习笔记/群论.md",
+    "Complex Analysis/Cauchy's Integral Formula and Holomorphic Functions.md",
+    "Complex Analysis/Meromorphic Functions and Residue.md",
+    "Complex Analysis/Laurent Series, Argument Principle and Biholomorphism.md",
+    "Complex Analysis/Harmonic Functions and Poisson Integral.md",
+    "Complex Analysis/Linear Fractional Transformation and Cross Ratio.md",
+    "范畴论基础/Yoneda 引理.pdf",
+    "范畴论基础/范畴的同构与等价.pdf",
+    "一些积分的计算.md",
+    "Welcome.md",
+    "范畴论基础",
+    "范畴论基础.md",
+    "范畴论基础/Yoneda 引理-6.png",
+    "范畴论基础/Yoneda 引理-5.png",
+    "Yoneda 引理-4.jpg",
+    "Excalidraw/Drawing 2026-08-22 20.03.51.excalidraw.md",
+    "范畴论基础/Yoneda 引理-4.png",
+    "Excalidraw/Drawing 2026-08-22 19.43.32.excalidraw.md",
+    "Yoneda 引理-3 (1).png",
+    "范畴论基础/Yoneda 引理-3.png",
+    "范畴论基础/Yoneda 引理-2.jpg",
+    "Yoneda 引理-2.jpg.crdownload",
+    "范畴论基础/Yoneda 引理-1.jpg",
+    "Untitled 2.canvas",
+    "Untitled.canvas",
+    "Untitled 1.canvas"
+  ]
+}
