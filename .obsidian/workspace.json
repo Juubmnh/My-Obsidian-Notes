@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "91cc40c118d07b29",
+        "id": "feb74453b37ed509",
         "type": "tabs",
         "children": [
           {
-            "id": "7bc13798f831bb84",
+            "id": "8d5e2dbf0796d8f9",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "面向类型的英语语法/I. 前言.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "I. 前言"
+              "title": "新标签页"
             }
           }
         ]
@@ -183,11 +179,22 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7bc13798f831bb84",
+  "active": "8d5e2dbf0796d8f9",
   "lastOpenFiles": [
+    "技巧型工具/初等算子演算v4.pdf",
+    "技巧型工具/初等算子演算.md",
+    "技巧型工具/差分算子是多项式环上的左模.md",
+    "技巧型工具/差分方程与动力系统.md",
+    "技巧型工具/常见积分方法.md",
+    "技巧型工具/初等数论杂谈.md",
+    "技巧型工具/形式洛朗级数.md",
+    "技巧型工具/源于线性代数的极值求解.md",
+    "技巧型工具/Elementary Mathematical Methods.md",
+    "技巧型工具/初等物理附言.md",
+    "Complex Analysis/Cauchy's Integral Formula and Holomorphic Functions.md",
+    "面向类型的英语语法/I. 前言.md",
     "面向类型的英语语法/III. 伴随结构.md",
     "面向类型的英语语法/II. 包含实体.md",
-    "面向类型的英语语法/I. 前言.md",
     "面向类型的英语语法",
     "README.md",
     "音乐理论探索邪想.md",
@@ -196,12 +203,8 @@
     "Amor et solitudo tandem venit in nihilum.md",
     "自由派音乐理论学习笔记.md",
     "抽象代数学习笔记/Galois 理论例题.png",
-    "技巧型工具/差分方程与动力系统.md",
     "技巧型工具/极值点偏移的隐函数解法.md",
     "技巧型工具/余面积公式.md",
-    "技巧型工具/形式洛朗级数.md",
-    "技巧型工具/初等算子演算.md",
-    "技巧型工具/初等数论杂谈.md",
     "Scripts/chord_real_12EDO.wav",
     "Scripts/chord_neat_fraction.wav",
     "Untitled.base",
@@ -213,16 +216,8 @@
     "范畴论基础/泛态射与伴随函子-1.jpg.crdownload",
     "抽象代数学习笔记/域与 Galois 理论.md",
     "抽象代数学习笔记/环论.md",
-    "抽象代数学习笔记/群论.md",
-    "Complex Analysis/Cauchy's Integral Formula and Holomorphic Functions.md",
-    "Complex Analysis/Meromorphic Functions and Residue.md",
-    "Complex Analysis/Laurent Series, Argument Principle and Biholomorphism.md",
-    "Complex Analysis/Harmonic Functions and Poisson Integral.md",
-    "Complex Analysis/Linear Fractional Transformation and Cross Ratio.md",
     "范畴论基础/Yoneda 引理.pdf",
     "范畴论基础/范畴的同构与等价.pdf",
-    "Welcome.md",
-    "范畴论基础",
     "范畴论基础/Yoneda 引理-6.png",
     "范畴论基础/Yoneda 引理-5.png",
     "Yoneda 引理-4.jpg",
