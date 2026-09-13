@@ -11,10 +11,14 @@
             "id": "8d5e2dbf0796d8f9",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "技巧型工具/差分算子是多项式环上的左模.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "差分算子是多项式环上的左模"
             }
           }
         ]
@@ -181,8 +185,8 @@
   },
   "active": "8d5e2dbf0796d8f9",
   "lastOpenFiles": [
-    "技巧型工具/初等算子演算v4.pdf",
     "技巧型工具/初等算子演算.md",
+    "技巧型工具/初等算子演算v4.pdf",
     "技巧型工具/差分算子是多项式环上的左模.md",
     "技巧型工具/差分方程与动力系统.md",
     "技巧型工具/常见积分方法.md",
