@@ -306,3 +306,21 @@ We denote a combinatorics problem by $(S,M;r)$ where $S$ is a set of source obje
 > \end{align}
 > $$
 
+> [!note] Theorem 19.1 (Solid angle)
+> $$
+> \begin{align}
+> \theta&:=\frac{l}{r}\\
+> S&=\frac{1}{2}r^2\theta\\
+> \Omega&:=\frac{A}{r^2}\\
+> V&=\frac{1}{3}r^3\Omega\\\\
+> \mathrm dA&=(r\mathrm d\theta)(r\sin\theta\mathrm d\phi)\\
+> &=r^2\sin\theta\mathrm d\theta\mathrm d\phi\\
+> \mathrm d\Omega&=\sin\theta\mathrm d\theta\mathrm d\phi\\\\
+> \Omega(S^2)&=4\pi
+> \end{align}
+> $$
+
+> [!note] Theorem 19.2 (Pappus-Guldinus centroid formula)
+> $$
+> V=2\pi\int_D r(x,y)\mathrm d\sigma=2\pi Sr(\bar x,\bar y)
+> $$
