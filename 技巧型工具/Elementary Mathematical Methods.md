@@ -324,3 +324,8 @@ We denote a combinatorics problem by $(S,M;r)$ where $S$ is a set of source obje
 > $$
 > V=2\pi\int_D r(x,y)\mathrm d\sigma=2\pi Sr(\bar x,\bar y)
 > $$
+
+> [!note] Theorem 19.3 (Scale factor formula of affine transformations)
+> $$\frac{L_1}{\sin(OQ,v)}=\frac{L_2}{\sin(OP,v)}\iff J_\Pi=\frac{\sin(OP,v)}{\sin(OQ,v)}$$
+> where $$\Pi:\Sigma_1\rightarrow\Sigma_2,\angle(\Sigma_1,\Sigma_2)=POQ$$
+
