@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "eaf9e42aa205252b",
+        "id": "1072aca315255b07",
         "type": "tabs",
         "children": [
           {
-            "id": "a39d9d9f70d3e3db",
+            "id": "5c736265d75afa14",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -179,11 +179,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a39d9d9f70d3e3db",
+  "active": "63cdf8414002e804",
   "lastOpenFiles": [
     "技巧型工具/祖暅-帕普斯原理推论——广义直柱体体积公式.pdf",
     "技巧型工具/Elementary Mathematical Methods.md",
-    "祖暅-帕普斯原理推论——广义直柱体体积公式.md",
+    "技巧型工具/祖暅-帕普斯原理推论——广义直柱体体积公式.md",
     "音乐理论探索邪想.md",
     "技巧型工具/初等数论杂谈.md",
     "技巧型工具/差分算子是多项式环上的左模.md",
