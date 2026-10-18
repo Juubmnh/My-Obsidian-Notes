@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "adbbd6e4dd23a1a4",
+        "id": "f9dcb595b43d6181",
         "type": "tabs",
         "children": [
           {
-            "id": "33fde7854964cfa4",
+            "id": "00a1e0bfc282083c",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -168,7 +168,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 298.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -183,14 +183,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "33fde7854964cfa4",
+  "active": "00a1e0bfc282083c",
   "lastOpenFiles": [
+    "音乐理论探索邪想.md",
+    "音乐理论探索邪想-10.1.jpg",
+    "音乐理论探索邪想-14.1.jpg",
     "技巧型工具/初等算子演算.md",
     "技巧型工具/Hermite 插值在极值点估计中的应用.md",
     "技巧型工具/Elementary Mathematical Methods.md",
     "技巧型工具/祖暅-帕普斯原理推论——广义直柱体体积公式.pdf",
     "技巧型工具/祖暅-帕普斯原理推论——广义直柱体体积公式.md",
-    "音乐理论探索邪想.md",
     "技巧型工具/初等数论杂谈.md",
     "技巧型工具/差分算子是多项式环上的左模.md",
     "技巧型工具/差分方程与动力系统.md",
@@ -221,7 +223,6 @@
     "范畴论基础/泛态射与伴随函子.pdf",
     "范畴论基础/泛态射与伴随函子-1.jpg",
     "范畴论基础/泛态射与伴随函子-1.jpg.crdownload",
-    "抽象代数学习笔记/域与 Galois 理论.md",
     "范畴论基础/Yoneda 引理.pdf",
     "范畴论基础/Yoneda 引理-6.png",
     "范畴论基础/Yoneda 引理-5.png",
@@ -229,8 +230,6 @@
     "范畴论基础/Yoneda 引理-4.png",
     "Yoneda 引理-3 (1).png",
     "范畴论基础/Yoneda 引理-3.png",
-    "范畴论基础/Yoneda 引理-2.jpg",
-    "范畴论基础/Yoneda 引理-1.jpg",
     "Untitled 2.canvas",
     "Untitled.canvas",
     "Untitled 1.canvas"
