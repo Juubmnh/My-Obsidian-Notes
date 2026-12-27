@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "f9dcb595b43d6181",
+        "id": "68a74e083ff8dece",
         "type": "tabs",
         "children": [
           {
-            "id": "00a1e0bfc282083c",
+            "id": "59d3eb8e2e7a13c9",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "音乐理论探索邪想.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "音乐理论探索邪想"
+              "title": "新标签页"
             }
           }
         ]
@@ -183,43 +179,44 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "00a1e0bfc282083c",
+  "active": "59d3eb8e2e7a13c9",
   "lastOpenFiles": [
+    "技巧型工具/初等算子演算.md",
+    "技巧型工具/等差混合等比数列.md",
+    "技巧型工具/数值误差分析.md",
+    "技巧型工具/差分方程与动力系统.md",
+    "技巧型工具/正交投影的水平偏转角.md",
+    "一些积分的计算.md",
+    "技巧型工具/Elementary Mathematical Methods.md",
+    "技巧型工具/未命名.md",
+    "技巧型工具/常见积分方法.md",
+    "技巧型工具/初等数论杂谈.md",
+    "技巧型工具/待定微分方程法求不定积分.md",
+    "技巧型工具/初等物理附言.md",
     "音乐理论探索邪想.md",
     "音乐理论探索邪想-10.1.jpg",
     "音乐理论探索邪想-14.1.jpg",
-    "技巧型工具/初等算子演算.md",
     "技巧型工具/Hermite 插值在极值点估计中的应用.md",
-    "技巧型工具/Elementary Mathematical Methods.md",
     "技巧型工具/祖暅-帕普斯原理推论——广义直柱体体积公式.pdf",
     "技巧型工具/祖暅-帕普斯原理推论——广义直柱体体积公式.md",
-    "技巧型工具/初等数论杂谈.md",
     "技巧型工具/差分算子是多项式环上的左模.md",
-    "技巧型工具/差分方程与动力系统.md",
     "技巧型工具/初等算子演算v4.pdf",
-    "技巧型工具/常见积分方法.md",
     "技巧型工具/形式洛朗级数.md",
     "技巧型工具/源于线性代数的极值求解.md",
-    "技巧型工具/初等物理附言.md",
     "Complex Analysis/Cauchy's Integral Formula and Holomorphic Functions.md",
     "面向类型的英语语法/I. 前言.md",
     "面向类型的英语语法/III. 伴随结构.md",
     "面向类型的英语语法/II. 包含实体.md",
     "面向类型的英语语法",
     "README.md",
-    "一些积分的计算.md",
     "面向类型的英语语法",
     "Amor et solitudo tandem venit in nihilum.md",
     "自由派音乐理论学习笔记.md",
     "抽象代数学习笔记/Galois 理论例题.png",
     "技巧型工具/极值点偏移的隐函数解法.md",
-    "技巧型工具/余面积公式.md",
     "Scripts/chord_real_12EDO.wav",
     "Scripts/chord_neat_fraction.wav",
     "Untitled.base",
-    "范畴论基础/Yoneda 引理.md",
-    "范畴论基础/范畴的同构与等价.md",
-    "范畴论基础/泛态射与伴随函子.md",
     "范畴论基础/泛态射与伴随函子.pdf",
     "范畴论基础/泛态射与伴随函子-1.jpg",
     "范畴论基础/泛态射与伴随函子-1.jpg.crdownload",
