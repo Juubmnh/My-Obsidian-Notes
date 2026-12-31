@@ -2,5 +2,6 @@
   "textFontFamily": "Book Antiqua",
   "baseFontSize": 20,
   "cssTheme": "Border",
-  "theme": "system"
+  "theme": "system",
+  "showRibbon": true
 }

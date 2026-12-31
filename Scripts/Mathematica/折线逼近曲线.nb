@@ -1,0 +1,424 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 13.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       158,          7]
+NotebookDataLength[     15710,        414]
+NotebookOptionsPosition[     15205,        396]
+NotebookOutlinePosition[     15623,        413]
+CellTagsIndexPosition[     15580,        410]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{
+   RowBox[{"ClearAll", "[", "\"\<Global`*\>\"", "]"}], ";"}], 
+  "\[IndentingNewLine]", "\n", 
+  RowBox[{"(*", 
+   RowBox[{"1.", " ", "\:5b9a\:4e49\:539f\:66f2\:7ebf", " ", 
+    RowBox[{"(", 
+     RowBox[{"\:793a\:4f8b", "\:ff1a", "\:629b\:7269\:7ebf"}], ")"}]}], 
+   "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"r", "[", "t_", "]"}], ":=", 
+   RowBox[{"{", 
+    RowBox[{"t", ",", 
+     RowBox[{
+      RowBox[{
+       FractionBox["1", "2"], 
+       RowBox[{"Sin", "[", 
+        RowBox[{"2", "Pi", " ", "t"}], "]"}]}], "+", 
+      FractionBox["1", "2"]}]}], "}"}]}], ";"}], "\n", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"tMin", "=", "0"}], ";", 
+   RowBox[{"tMax", "=", "1"}], ";"}], "\[IndentingNewLine]", "\n", 
+  RowBox[{"(*", 
+   RowBox[{"2.", " ", "\:8bbe\:7f6e\:91c7\:6837\:70b9\:4e2a\:6570", " ", 
+    RowBox[{"(", 
+     RowBox[{"\:6298\:7ebf\:6bb5\:6570", "=", 
+      RowBox[{"n", "-", "1"}]}], ")"}]}], "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"n", "=", "30"}], ";"}], "\n", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"samples", "=", 
+    RowBox[{"Table", "[", 
+     RowBox[{"t", ",", 
+      RowBox[{"{", 
+       RowBox[{"t", ",", "tMin", ",", "tMax", ",", 
+        RowBox[{
+         RowBox[{"(", 
+          RowBox[{"tMax", "-", "tMin"}], ")"}], "/", 
+         RowBox[{"(", 
+          RowBox[{"n", "-", "1"}], ")"}]}]}], "}"}]}], "]"}]}], ";"}], 
+  "\[IndentingNewLine]", "\n", 
+  RowBox[{"(*", 
+   RowBox[{
+   "3.", " ", 
+    "\:8ba1\:7b97\:539f\:66f2\:7ebf\:7684\:603b\:5f27\:957f\:51fd\:6570", " ", 
+    RowBox[{"(", "\:7528\:4e8e\:5f52\:4e00\:5316", ")"}]}], 
+   "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"speed", "[", "t_", "]"}], ":=", 
+   RowBox[{"Norm", "[", 
+    RowBox[{
+     RowBox[{"D", "[", 
+      RowBox[{
+       RowBox[{"r", "[", "tau", "]"}], ",", "tau"}], "]"}], "/.", " ", 
+     RowBox[{"tau", "->", "t"}]}], "]"}]}], ";"}], "\n", 
+ RowBox[{
+  RowBox[{
+   RowBox[{
+    RowBox[{"totalArcLen", "[", 
+     RowBox[{"t1_", ",", "t2_"}], "]"}], ":=", 
+    RowBox[{"NIntegrate", "[", 
+     RowBox[{
+      RowBox[{"speed", "[", "q", "]"}], ",", 
+      RowBox[{"{", 
+       RowBox[{"q", ",", "t1", ",", "t2"}], "}"}]}], "]"}]}], ";"}], "\n", 
+  "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+   "4.", " ", 
+    "\:6784\:9020\:6bcf\:4e00\:6bb5\:6298\:7ebf\:7684\:6620\:5c04\:51fd\:6570\
+", " ", "s_i", 
+    RowBox[{"(", "t", ")"}]}], "*)"}], "\[IndentingNewLine]", 
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{"\:7ed9\:5b9a\:5168\:5c40\:65f6\:95f4", " ", "t"}], ",", 
+    "\:627e\:5230\:5b83\:5c5e\:4e8e\:54ea\:4e00\:6bb5", ",", 
+    "\:5e76\:8fd4\:56de\:8be5\:6bb5\:5185\:7684\:5f52\:4e00\:5316\:8fdb\:5ea6\
+"}], "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{
+    RowBox[{"getSegmentProgress", "[", 
+     RowBox[{"t_", "?", "NumericQ"}], "]"}], ":=", 
+    RowBox[{"Module", "[", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{"i", ",", "tStart", ",", "tEnd", ",", "segLen"}], "}"}], ",", 
+      RowBox[{"(*", 
+       RowBox[{
+       "\:786e\:5b9a\:5f53\:524d\:65f6\:95f4\:6240\:5728\:7684\:6bb5\:7d22\
+\:5f15", " ", "i"}], "*)"}], 
+      RowBox[{
+       RowBox[{"i", "=", 
+        RowBox[{
+         RowBox[{
+          RowBox[{"IntervalMemberQ", "[", 
+           RowBox[{"#", ",", "t"}], "]"}], "&"}], "/@", 
+         RowBox[{"(", 
+          RowBox[{"Interval", "/@", 
+           RowBox[{"Partition", "[", 
+            RowBox[{"samples", ",", "2", ",", "1"}], "]"}]}], ")"}]}]}], ";", 
+       "\[IndentingNewLine]", 
+       RowBox[{"i", "=", 
+        RowBox[{
+         RowBox[{"FirstPosition", "[", 
+          RowBox[{"i", ",", "True"}], "]"}], "[", 
+         RowBox[{"[", "1", "]"}], "]"}]}], ";", "\[IndentingNewLine]", 
+       RowBox[{"tStart", "=", 
+        RowBox[{"samples", "[", 
+         RowBox[{"[", "i", "]"}], "]"}]}], ";", "\[IndentingNewLine]", 
+       RowBox[{"tEnd", "=", 
+        RowBox[{"samples", "[", 
+         RowBox[{"[", 
+          RowBox[{"i", "+", "1"}], "]"}], "]"}]}], ";", "\[IndentingNewLine]", 
+       RowBox[{
+       "(*", "\:8ba1\:7b97\:8be5\:6bb5\:539f\:66f2\:7ebf\:7684\:603b\:5f27\
+\:957f", "*)"}], 
+       RowBox[{"segLen", "=", 
+        RowBox[{"totalArcLen", "[", 
+         RowBox[{"tStart", ",", "tEnd"}], "]"}]}], ";", "\[IndentingNewLine]", 
+       RowBox[{
+       "(*", "\:8ba1\:7b97\:4ece\:6bb5\:8d77\:70b9\:5230\:5f53\:524d\:65f6\
+\:95f4\:7684\:7d2f\:79ef\:5f27\:957f", "*)"}], 
+       RowBox[{"If", "[", 
+        RowBox[{
+         RowBox[{"segLen", "==", "0"}], ",", "0", ",", 
+         RowBox[{
+          RowBox[{"totalArcLen", "[", 
+           RowBox[{"tStart", ",", "t"}], "]"}], "/", "segLen"}]}], "]"}]}]}], 
+     "]"}]}], ";"}], "\[IndentingNewLine]", "\n", 
+  RowBox[{"(*", 
+   RowBox[{"5.", " ", "\:751f\:6210\:6298\:7ebf\:9876\:70b9"}], 
+   "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"vertices", "=", 
+   RowBox[{"r", "/@", "samples"}]}], ";"}], "\n", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"lineSegments", "=", 
+    RowBox[{"Partition", "[", 
+     RowBox[{"vertices", ",", "2", ",", "1"}], "]"}]}], ";"}], 
+  "\[IndentingNewLine]", "\n", 
+  RowBox[{"(*", 
+   RowBox[{"6.", " ", "\:52a8\:753b\:5c55\:793a\:5bf9\:6bd4"}], 
+   "*)"}]}], "\[IndentingNewLine]", 
+ RowBox[{"Animate", "[", 
+  RowBox[{
+   RowBox[{"Module", "[", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{
+      "i", ",", "tStart", ",", "tEnd", ",", "prog", ",", "posOnLine"}], "}"}],
+      ",", 
+     RowBox[{"(*", "\:786e\:5b9a\:6bb5", "*)"}], 
+     RowBox[{
+      RowBox[{"i", "=", 
+       RowBox[{"Max", "[", 
+        RowBox[{"1", ",", 
+         RowBox[{"Min", "[", 
+          RowBox[{
+           RowBox[{"n", "-", "1"}], ",", 
+           RowBox[{
+            RowBox[{"Floor", "[", 
+             RowBox[{
+              RowBox[{
+               RowBox[{"(", 
+                RowBox[{"time", "-", "tMin"}], ")"}], "/", 
+               RowBox[{"(", 
+                RowBox[{"tMax", "-", "tMin"}], ")"}]}], "*", 
+              RowBox[{"(", 
+               RowBox[{"n", "-", "1"}], ")"}]}], "]"}], "+", "1"}]}], "]"}]}],
+         "]"}]}], ";", "\[IndentingNewLine]", 
+      RowBox[{"tStart", "=", 
+       RowBox[{"samples", "[", 
+        RowBox[{"[", "i", "]"}], "]"}]}], ";", "\[IndentingNewLine]", 
+      RowBox[{"tEnd", "=", 
+       RowBox[{"samples", "[", 
+        RowBox[{"[", 
+         RowBox[{"i", "+", "1"}], "]"}], "]"}]}], ";", "\[IndentingNewLine]", 
+      RowBox[{
+      "(*", "\:83b7\:53d6\:8be5\:6bb5\:5185\:7684\:901f\:7387\:7b49\:4ef7\
+\:8fdb\:5ea6", "*)"}], 
+      RowBox[{"prog", "=", 
+       RowBox[{"getSegmentProgress", "[", "time", "]"}]}], ";", 
+      "\[IndentingNewLine]", 
+      RowBox[{"(*", 
+       RowBox[{
+        RowBox[{
+        "\:8ba1\:7b97\:6298\:7ebf\:4e0a\:7684\:4f4d\:7f6e", ":", "P"}], "=", 
+        RowBox[{"P_start", "+", 
+         RowBox[{"prog", "*", 
+          RowBox[{"(", 
+           RowBox[{"P_end", "-", "P_start"}], ")"}]}]}]}], "*)"}], 
+      RowBox[{"posOnLine", "=", 
+       RowBox[{
+        RowBox[{"lineSegments", "[", 
+         RowBox[{"[", 
+          RowBox[{"i", ",", "1"}], "]"}], "]"}], "+", 
+        RowBox[{"prog", "*", 
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"lineSegments", "[", 
+            RowBox[{"[", 
+             RowBox[{"i", ",", "2"}], "]"}], "]"}], "-", 
+           RowBox[{"lineSegments", "[", 
+            RowBox[{"[", 
+             RowBox[{"i", ",", "1"}], "]"}], "]"}]}], ")"}]}]}]}], ";", 
+      "\[IndentingNewLine]", 
+      RowBox[{"Graphics", "[", 
+       RowBox[{
+        RowBox[{"{", 
+         RowBox[{"(*", 
+          RowBox[{
+          "\:7070\:8272\:865a\:7ebf", "\:ff1a", "\:539f\:8f68\:8ff9"}], 
+          "*)"}], 
+         RowBox[{
+          RowBox[{"{", 
+           RowBox[{"Dashed", ",", "Gray", ",", 
+            RowBox[{"Opacity", "[", "0.5", "]"}], ",", 
+            RowBox[{
+             RowBox[{"ParametricPlot", "[", 
+              RowBox[{
+               RowBox[{"r", "[", "tau", "]"}], ",", 
+               RowBox[{"{", 
+                RowBox[{"tau", ",", "0", ",", "1"}], "}"}]}], "]"}], "[", 
+             RowBox[{"[", "1", "]"}], "]"}]}], "}"}], ",", 
+          RowBox[{"(*", 
+           RowBox[{
+           "\:84dd\:8272\:5b9e\:7ebf", "\:ff1a", "\:6298\:7ebf\:8def\:5f84"}],
+            "*)"}], 
+          RowBox[{"{", 
+           RowBox[{"Thick", ",", "Blue", ",", 
+            RowBox[{"Line", "[", "vertices", "]"}]}], "}"}], ",", 
+          RowBox[{"(*", 
+           RowBox[{"\:7ea2\:70b9", "\:ff1a", 
+            RowBox[{"\:539f\:66f2\:7ebf\:5300\:901f\:8fd0\:52a8", " ", 
+             RowBox[{"(", "t", ")"}]}]}], "*)"}], 
+          RowBox[{"{", 
+           RowBox[{"Red", ",", 
+            RowBox[{"PointSize", "[", "0.03", "]"}], ",", 
+            RowBox[{"Point", "[", 
+             RowBox[{"r", "[", "time", "]"}], "]"}]}], "}"}], ",", 
+          RowBox[{"(*", 
+           RowBox[{"\:84dd\:70b9", "\:ff1a", 
+            RowBox[{"\:6298\:7ebf\:53d8\:901f\:8fd0\:52a8", " ", 
+             RowBox[{"(", "s", ")"}]}]}], "*)"}], 
+          RowBox[{"{", 
+           RowBox[{"Blue", ",", 
+            RowBox[{"PointSize", "[", "0.04", "]"}], ",", 
+            RowBox[{"Point", "[", "posOnLine", "]"}]}], "}"}], ",", 
+          RowBox[{"(*", "\:8f85\:52a9\:8fde\:7ebf", "*)"}], 
+          RowBox[{"{", 
+           RowBox[{"Thin", ",", "Dotted", ",", "Gray", ",", 
+            RowBox[{"Line", "[", 
+             RowBox[{"{", 
+              RowBox[{
+               RowBox[{"r", "[", "time", "]"}], ",", "posOnLine"}], "}"}], 
+             "]"}]}], "}"}]}], "}"}], ",", 
+        RowBox[{"PlotRange", "->", 
+         RowBox[{"{", 
+          RowBox[{
+           RowBox[{"{", 
+            RowBox[{
+             RowBox[{"-", "0.1"}], ",", "1.1"}], "}"}], ",", 
+           RowBox[{"{", 
+            RowBox[{
+             RowBox[{"-", "0.1"}], ",", "1.1"}], "}"}]}], "}"}]}], ",", 
+        RowBox[{"Frame", "->", "True"}], ",", 
+        RowBox[{"AspectRatio", "->", "1"}], ",", 
+        RowBox[{"PlotLabel", "->", 
+         RowBox[{"Style", "[", 
+          RowBox[{
+           RowBox[{"Row", "[", 
+            RowBox[{"{", 
+             RowBox[{
+             "\"\<Segment: \>\"", ",", "i", ",", 
+              "\"\< | Local Progress s(t): \>\"", ",", 
+              RowBox[{"NumberForm", "[", 
+               RowBox[{"prog", ",", 
+                RowBox[{"{", 
+                 RowBox[{"2", ",", "2"}], "}"}]}], "]"}]}], "}"}], "]"}], ",",
+            "12"}], "]"}]}]}], "]"}]}]}], "]"}], ",", 
+   RowBox[{"{", 
+    RowBox[{"time", ",", "0.0001", ",", "0.9999", ",", "0.005"}], "}"}], ",", 
+   RowBox[{
+   "(*", "\:907f\:5f00\:8fb9\:754c\:70b9\:9632\:6b62\:79ef\:5206\:62a5\:9519",
+     "*)"}], 
+   RowBox[{"AnimationRate", "->", "0.1"}]}], "]"}]}], "Input",
+ CellChangeTimes->{{3.984427800210498*^9, 3.9844280053718476`*^9}},
+ CellLabel->
+  "In[149]:=",ExpressionUUID->"cb1139af-7c5d-49b1-90c0-2b79a974f6bc"],
+
+Cell[BoxData[
+ TagBox[
+  StyleBox[
+   DynamicModuleBox[{$CellContext`time$$ = 0.3301, Typeset`show$$ = True, 
+    Typeset`bookmarkList$$ = {}, Typeset`bookmarkMode$$ = "Menu", 
+    Typeset`animator$$, Typeset`animvar$$ = 1, Typeset`name$$ = 
+    "\"\:65e0\:6807\:9898\"", Typeset`specs$$ = {{
+      Hold[$CellContext`time$$], 0.0001, 0.9999, 0.005}}, Typeset`size$$ = {
+    360., {184., 188.13378939393442`}}, Typeset`update$$ = 0, 
+    Typeset`initDone$$, Typeset`skipInitDone$$ = True}, 
+    DynamicBox[Manipulate`ManipulateBoxes[
+     1, StandardForm, "Variables" :> {$CellContext`time$$ = 0.0001}, 
+      "ControllerVariables" :> {}, 
+      "OtherVariables" :> {
+       Typeset`show$$, Typeset`bookmarkList$$, Typeset`bookmarkMode$$, 
+        Typeset`animator$$, Typeset`animvar$$, Typeset`name$$, 
+        Typeset`specs$$, Typeset`size$$, Typeset`update$$, Typeset`initDone$$,
+         Typeset`skipInitDone$$}, "Body" :> 
+      Module[{$CellContext`i$, $CellContext`tStart$, $CellContext`tEnd$, \
+$CellContext`prog$, $CellContext`posOnLine$}, $CellContext`i$ = Max[1, 
+           
+           Min[$CellContext`n - 1, 
+            Floor[(($CellContext`time$$ - \
+$CellContext`tMin)/($CellContext`tMax - $CellContext`tMin)) ($CellContext`n - 
+               1)] + 1]]; $CellContext`tStart$ = 
+         Part[$CellContext`samples, $CellContext`i$]; $CellContext`tEnd$ = 
+         Part[$CellContext`samples, $CellContext`i$ + 
+           1]; $CellContext`prog$ = \
+$CellContext`getSegmentProgress[$CellContext`time$$]; $CellContext`posOnLine$ = 
+         Part[$CellContext`lineSegments, $CellContext`i$, 
+            1] + $CellContext`prog$ (
+            Part[$CellContext`lineSegments, $CellContext`i$, 2] - 
+            Part[$CellContext`lineSegments, $CellContext`i$, 1]); 
+        Graphics[{{Dashed, Gray, 
+            Opacity[0.5], 
+            Part[
+             ParametricPlot[
+              $CellContext`r[$CellContext`tau], {$CellContext`tau, 0, 1}], 
+             1]}, {Thick, Blue, 
+            Line[$CellContext`vertices]}, {Red, 
+            PointSize[0.03], 
+            Point[
+             $CellContext`r[$CellContext`time$$]]}, {Blue, 
+            PointSize[0.04], 
+            Point[$CellContext`posOnLine$]}, {Thin, Dotted, Gray, 
+            Line[{
+              $CellContext`r[$CellContext`time$$], \
+$CellContext`posOnLine$}]}}, PlotRange -> {{-0.1, 1.1}, {-0.1, 1.1}}, Frame -> 
+          True, AspectRatio -> 1, PlotLabel -> Style[
+            Row[{"Segment: ", $CellContext`i$, " | Local Progress s(t): ", 
+              NumberForm[$CellContext`prog$, {2, 2}]}], 12]]], 
+      "Specifications" :> {{$CellContext`time$$, 0.0001, 0.9999, 0.005, 
+         AnimationRate -> 0.1, 
+         AppearanceElements -> {
+          "ProgressSlider", "PlayPauseButton", "FasterSlowerButtons", 
+           "DirectionButton"}}}, 
+      "Options" :> {
+       ControlType -> Animator, AppearanceElements -> None, DefaultBaseStyle -> 
+        "Animate", DefaultLabelStyle -> "AnimateLabel", SynchronousUpdating -> 
+        True, ShrinkingDelay -> 10.}, "DefaultOptions" :> {}],
+     ImageSizeCache->{410., {220.13403309800196`, 225.86596690199804`}},
+     SingleEvaluation->True],
+    Deinitialization:>None,
+    DynamicModuleValues:>{},
+    SynchronousInitialization->True,
+    UndoTrackedVariables:>{Typeset`show$$, Typeset`bookmarkMode$$},
+    UnsavedVariables:>{Typeset`initDone$$},
+    UntrackedVariables:>{Typeset`size$$}], "Animate",
+   Deployed->True,
+   StripOnInput->False],
+  Manipulate`InterpretManipulate[1]]], "Output",
+ CellChangeTimes->{{3.9844278014962463`*^9, 3.98442782858381*^9}, {
+  3.9844278591912107`*^9, 3.9844280056938133`*^9}},
+ CellLabel->
+  "Out[159]=",ExpressionUUID->"a3395cd4-8df6-47d1-bb72-8ad2d897084b"]
+}, Open  ]]
+},
+WindowSize->{569.25, 624.75},
+WindowMargins->{{429, Automatic}, {42, Automatic}},
+FrontEndVersion->"13.0 for Microsoft Windows (64-bit) (2022\:5e742\:67084\
+\:65e5)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"9521af61-5498-435a-85b7-a172b8699a68"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[580, 22, 10866, 295, 1616, "Input",ExpressionUUID->"cb1139af-7c5d-49b1-90c0-2b79a974f6bc"],
+Cell[11449, 319, 3740, 74, 465, "Output",ExpressionUUID->"a3395cd4-8df6-47d1-bb72-8ad2d897084b"]
+}, Open  ]]
+}
+]
+*)
+
+(* End of internal cache information *)
+

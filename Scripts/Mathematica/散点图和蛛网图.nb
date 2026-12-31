@@ -1,0 +1,313 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 13.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       158,          7]
+NotebookDataLength[     11953,        303]
+NotebookOptionsPosition[     11225,        281]
+NotebookOutlinePosition[     11645,        298]
+CellTagsIndexPosition[     11602,        295]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell[BoxData[
+ RowBox[{"ListPlot", "[", 
+  RowBox[{
+   RowBox[{"NestList", "[", 
+    RowBox[{
+     RowBox[{"Function", "[", 
+      FractionBox[
+       RowBox[{
+        RowBox[{"4", "#"}], "-", "2"}], 
+       RowBox[{"#", "+", "1"}]], "]"}], ",", "1.4494897427831779`", ",", 
+     "30"}], "]"}], ",", 
+   RowBox[{"PlotStyle", "\[Rule]", "Red"}], ",", 
+   RowBox[{"PlotMarkers", "\[Rule]", "Automatic"}], ",", 
+   RowBox[{"AxesLabel", "\[Rule]", 
+    RowBox[{"{", 
+     RowBox[{"\"\<n\>\"", ",", "\"\<a_n\>\""}], "}"}]}], ",", 
+   RowBox[{"PlotRange", "\[Rule]", "All"}], ",", 
+   RowBox[{"GridLines", "\[Rule]", "Automatic"}]}], "]"}]], "Input",
+ CellChangeTimes->{{3.9744447452427754`*^9, 3.974444822431143*^9}, {
+  3.974444997179183*^9, 3.974444999522127*^9}},
+ CellLabel->"In[15]:=",ExpressionUUID->"9ce81c2f-b961-4e1b-ac8f-fb52cfc111b8"],
+
+Cell[BoxData[
+ GraphicsBox[{{}, 
+   {RGBColor[1, 0, 0], PointSize[0.012833333333333334`], AbsoluteThickness[
+    1.6], GeometricTransformationBox[InsetBox[
+      FormBox[
+       StyleBox[
+        GraphicsBox[
+         {EdgeForm[None], DiskBox[{0, 0}]}],
+        StripOnInput->False,
+        GraphicsBoxOptions->{DefaultBaseStyle->Directive[
+          PointSize[0.012833333333333334`], 
+          AbsoluteThickness[1.6], 
+          RGBColor[1, 0, 0]]}],
+       TraditionalForm], {0., 0.}, Automatic, Offset[6.272]], CompressedData["
+1:eJxTTMoPSmVmYGCQB2JGIGZigIEP9jFOQhoyht/toQIOi/a+vf743A8on8Nh
+Z0/EZ/eYX1C+gIPU949BSXt/Q/kiDufWlylJP/oD5Us4LN/Z/Ubx+F8oX8bh
+4JWs1oiif1C+gsNUbe3/7O9gfCWHE4ctMwxc/0P5Kg69f1JzOhthfDWHqL03
+mi+sgvE1HFgy/+pfOAbjazmwF52p3XQTxtdxSH10uzfpGYyv5/Cy+rTN43cw
+voGDa4NV9uQvML6hQ/dG5vKEHzC+kUPkR0ftV79gfGOHlrpbB2b/gfFNHDa7
+BDPt/QvjmzoUMsW8r/0H45s5OIXWTP8H55s7+JinJob8h/EtHA4krprSC+db
+Ongf2L19M5xv5eDFfF3lLJxv7VCXnS1xD863cZD43ZP6Es63dVB7EvbuA5xv
+58B3zOzLVzjf3qGjqML3J5APANBFoMQ=
+     "]]}, {{}, {}}},
+  AspectRatio->NCache[GoldenRatio^(-1), 0.6180339887498948],
+  Axes->{True, True},
+  AxesLabel->{
+    FormBox["\"n\"", TraditionalForm], 
+    FormBox["\"a_n\"", TraditionalForm]},
+  AxesOrigin->{0.37500000000000083`, 1.4189061944444756`},
+  DisplayFunction->Identity,
+  Frame->{{False, False}, {False, False}},
+  FrameLabel->{{None, None}, {None, None}},
+  FrameTicks->{{Automatic, Automatic}, {Automatic, Automatic}},
+  GridLines->{Automatic, Automatic},
+  GridLinesStyle->Directive[
+    GrayLevel[0.5, 0.4]],
+  Method->{
+   "OptimizePlotMarkers" -> True, "OptimizePlotMarkers" -> True, 
+    "CoordinatesToolOptions" -> {"DisplayFunction" -> ({
+        Identity[
+         Part[#, 1]], 
+        Identity[
+         Part[#, 2]]}& ), "CopiedValueFunction" -> ({
+        Identity[
+         Part[#, 1]], 
+        Identity[
+         Part[#, 2]]}& )}},
+  PlotRange->{{0.37500000000000083`, 31}, {1.4189061944444756`, 
+    1.9999936128798783`}},
+  PlotRangeClipping->True,
+  PlotRangePadding->{{
+     Scaled[0.02], 
+     Scaled[0.02]}, {
+     Scaled[0.05], 
+     Scaled[0.05]}},
+  Ticks->{Automatic, Automatic}]], "Output",
+ CellChangeTimes->{{3.974444746616807*^9, 3.974444822800435*^9}, 
+   3.9744450012962503`*^9},
+ CellLabel->"Out[15]=",ExpressionUUID->"c8a77518-a159-4294-a12f-a01d8d052cf2"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"With", "[", 
+   RowBox[{
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{"f", "=", 
+       RowBox[{"Function", "[", 
+        FractionBox[
+         RowBox[{
+          RowBox[{"4", "#"}], "-", "2"}], 
+         RowBox[{"#", "+", "1"}]], "]"}]}], ",", 
+      RowBox[{"xmin", "=", 
+       RowBox[{"-", "4"}]}], ",", 
+      RowBox[{"xmax", "=", "4"}]}], "}"}], ",", 
+    RowBox[{"Manipulate", "[", "\[IndentingNewLine]", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"alist", "=", 
+        RowBox[{"NestList", "[", 
+         RowBox[{"f", ",", "x0", ",", "nmax"}], "]"}]}], ";", 
+       "\[IndentingNewLine]", 
+       RowBox[{"lines", "=", 
+        RowBox[{"Flatten", "[", 
+         RowBox[{
+          RowBox[{"Table", "[", 
+           RowBox[{
+            RowBox[{"{", 
+             RowBox[{
+              RowBox[{"Line", "[", 
+               RowBox[{"{", 
+                RowBox[{
+                 RowBox[{"{", 
+                  RowBox[{
+                   RowBox[{"alist", "[", 
+                    RowBox[{"[", "i", "]"}], "]"}], ",", 
+                   RowBox[{"alist", "[", 
+                    RowBox[{"[", "i", "]"}], "]"}]}], "}"}], ",", 
+                 RowBox[{"{", 
+                  RowBox[{
+                   RowBox[{"alist", "[", 
+                    RowBox[{"[", "i", "]"}], "]"}], ",", 
+                   RowBox[{"alist", "[", 
+                    RowBox[{"[", 
+                    RowBox[{"i", "+", "1"}], "]"}], "]"}]}], "}"}]}], "}"}], 
+               "]"}], ",", 
+              RowBox[{"Line", "[", 
+               RowBox[{"{", 
+                RowBox[{
+                 RowBox[{"{", 
+                  RowBox[{
+                   RowBox[{"alist", "[", 
+                    RowBox[{"[", "i", "]"}], "]"}], ",", 
+                   RowBox[{"alist", "[", 
+                    RowBox[{"[", 
+                    RowBox[{"i", "+", "1"}], "]"}], "]"}]}], "}"}], ",", 
+                 RowBox[{"{", 
+                  RowBox[{
+                   RowBox[{"alist", "[", 
+                    RowBox[{"[", 
+                    RowBox[{"i", "+", "1"}], "]"}], "]"}], ",", 
+                   RowBox[{"alist", "[", 
+                    RowBox[{"[", 
+                    RowBox[{"i", "+", "1"}], "]"}], "]"}]}], "}"}]}], "}"}], 
+               "]"}]}], "}"}], ",", 
+            RowBox[{"{", 
+             RowBox[{"i", ",", "1", ",", 
+              RowBox[{
+               RowBox[{"Length", "[", "alist", "]"}], "-", "1"}]}], "}"}]}], 
+           "]"}], ",", "1"}], "]"}]}], ";", "\[IndentingNewLine]", 
+       RowBox[{"Show", "[", 
+        RowBox[{
+         RowBox[{"Plot", "[", 
+          RowBox[{
+           RowBox[{"{", 
+            RowBox[{"x", ",", 
+             RowBox[{"f", "[", "x", "]"}]}], "}"}], ",", 
+           RowBox[{"{", 
+            RowBox[{"x", ",", "xmin", ",", "xmax"}], "}"}], ",", 
+           RowBox[{"PlotStyle", "->", 
+            RowBox[{"{", 
+             RowBox[{"Gray", ",", "Blue"}], "}"}]}], ",", 
+           RowBox[{"AxesLabel", "->", 
+            RowBox[{"{", 
+             RowBox[{"\"\<x\>\"", ",", "\"\<y\>\""}], "}"}]}], ",", 
+           RowBox[{"PlotLegends", "->", 
+            RowBox[{"{", 
+             RowBox[{"\"\<y=x\>\"", ",", "\"\<y=f(x)\>\""}], "}"}]}], ",", 
+           RowBox[{"GridLines", "->", "Automatic"}]}], "]"}], ",", 
+         RowBox[{"Graphics", "[", 
+          RowBox[{"{", 
+           RowBox[{"Red", ",", "lines"}], "}"}], "]"}]}], "]"}]}], ",", 
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"{", 
+         RowBox[{"x0", ",", "0", ",", "\"\<\:521d\:503c a\:2080\>\""}], "}"}],
+         ",", "xmin", ",", "xmax", ",", "0.1"}], "}"}], ",", 
+      RowBox[{"{", 
+       RowBox[{
+        RowBox[{"{", 
+         RowBox[{"nmax", ",", "10", ",", "\"\<\:8fed\:4ee3\:6b21\:6570\>\""}],
+          "}"}], ",", "1", ",", "50", ",", "1"}], "}"}]}], "]"}]}], "]"}], 
+  "\n"}]], "Input",
+ CellChangeTimes->{{3.974445015440538*^9, 3.974445240651105*^9}, 
+   3.974445360459568*^9, {3.974445646236471*^9, 3.9744456501870933`*^9}, {
+   3.9744456881070275`*^9, 3.974445814260313*^9}, {3.9744458702075453`*^9, 
+   3.9744458706738615`*^9}, {3.9744459068804827`*^9, 3.9744459992560077`*^9}},
+ CellLabel->"In[39]:=",ExpressionUUID->"5c3d9a96-a85c-4f21-833d-912673273373"],
+
+Cell[BoxData[
+ TagBox[
+  StyleBox[
+   DynamicModuleBox[{$CellContext`nmax$$ = 10, $CellContext`x0$$ = 
+    3.4000000000000004`, Typeset`show$$ = True, Typeset`bookmarkList$$ = {}, 
+    Typeset`bookmarkMode$$ = "Menu", Typeset`animator$$, Typeset`animvar$$ = 
+    1, Typeset`name$$ = "\"\:65e0\:6807\:9898\"", Typeset`specs$$ = {{{
+       Hold[$CellContext`x0$$], 0, "\:521d\:503c a\:2080"}, -4, 4, 0.1}, {{
+       Hold[$CellContext`nmax$$], 10, "\:8fed\:4ee3\:6b21\:6570"}, 1, 50, 1}},
+     Typeset`size$$ = {436., {114., 118.}}, Typeset`update$$ = 0, 
+    Typeset`initDone$$, Typeset`skipInitDone$$ = True}, 
+    DynamicBox[Manipulate`ManipulateBoxes[
+     1, StandardForm, 
+      "Variables" :> {$CellContext`nmax$$ = 10, $CellContext`x0$$ = 0}, 
+      "ControllerVariables" :> {}, 
+      "OtherVariables" :> {
+       Typeset`show$$, Typeset`bookmarkList$$, Typeset`bookmarkMode$$, 
+        Typeset`animator$$, Typeset`animvar$$, Typeset`name$$, 
+        Typeset`specs$$, Typeset`size$$, Typeset`update$$, Typeset`initDone$$,
+         Typeset`skipInitDone$$}, 
+      "Body" :> ($CellContext`alist = 
+        NestList[(4 # - 2)/(# + 
+          1)& , $CellContext`x0$$, $CellContext`nmax$$]; $CellContext`lines = 
+        Flatten[
+          Table[{
+            Line[{{
+               Part[$CellContext`alist, $CellContext`i], 
+               Part[$CellContext`alist, $CellContext`i]}, {
+               Part[$CellContext`alist, $CellContext`i], 
+               Part[$CellContext`alist, $CellContext`i + 1]}}], 
+            Line[{{
+               Part[$CellContext`alist, $CellContext`i], 
+               Part[$CellContext`alist, $CellContext`i + 1]}, {
+               Part[$CellContext`alist, $CellContext`i + 1], 
+               
+               Part[$CellContext`alist, $CellContext`i + 
+                1]}}]}, {$CellContext`i, 1, Length[$CellContext`alist] - 1}], 
+          1]; Show[
+         Plot[{$CellContext`x, 
+           ((4 # - 2)/(# + 1)& )[$CellContext`x]}, {$CellContext`x, -4, 4}, 
+          PlotStyle -> {Gray, Blue}, AxesLabel -> {"x", "y"}, 
+          PlotLegends -> {"y=x", "y=f(x)"}, GridLines -> Automatic], 
+         Graphics[{Red, $CellContext`lines}]]), 
+      "Specifications" :> {{{$CellContext`x0$$, 0, 
+          "\:521d\:503c a\:2080"}, -4, 4, 
+         0.1}, {{$CellContext`nmax$$, 10, "\:8fed\:4ee3\:6b21\:6570"}, 1, 50, 
+         1}}, "Options" :> {}, "DefaultOptions" :> {}],
+     ImageSizeCache->{486., {179.13403309800196`, 184.86596690199804`}},
+     SingleEvaluation->True],
+    Deinitialization:>None,
+    DynamicModuleValues:>{},
+    SynchronousInitialization->True,
+    UndoTrackedVariables:>{Typeset`show$$, Typeset`bookmarkMode$$},
+    UnsavedVariables:>{Typeset`initDone$$},
+    UntrackedVariables:>{Typeset`size$$}], "Manipulate",
+   Deployed->True,
+   StripOnInput->False],
+  Manipulate`InterpretManipulate[1]]], "Output",
+ CellChangeTimes->{
+  3.9744456536953087`*^9, 3.9744457057371273`*^9, 3.9744458219997263`*^9, {
+   3.9744458576905527`*^9, 3.974445884004056*^9}, {3.9744459206947975`*^9, 
+   3.9744459240607643`*^9}, {3.9744459778562393`*^9, 3.974446004234705*^9}},
+ CellLabel->"Out[39]=",ExpressionUUID->"8617faf9-3088-46ad-978d-ab4c569b1f30"]
+}, Open  ]]
+},
+WindowSize->{569.25, 624.75},
+WindowMargins->{{90.75, Automatic}, {Automatic, 51}},
+FrontEndVersion->"13.0 for Microsoft Windows (64-bit) (2022\:5e742\:67084\
+\:65e5)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"1e57c22a-296a-4faf-b986-c8ff31cb4346"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[580, 22, 840, 20, 140, "Input",ExpressionUUID->"9ce81c2f-b961-4e1b-ac8f-fb52cfc111b8"],
+Cell[1423, 44, 2304, 58, 245, "Output",ExpressionUUID->"c8a77518-a159-4294-a12f-a01d8d052cf2"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[3764, 107, 4248, 107, 488, "Input",ExpressionUUID->"5c3d9a96-a85c-4f21-833d-912673273373"],
+Cell[8015, 216, 3194, 62, 406, "Output",ExpressionUUID->"8617faf9-3088-46ad-978d-ab4c569b1f30"]
+}, Open  ]]
+}
+]
+*)
+
+(* End of internal cache information *)
+

@@ -4,17 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "68a74e083ff8dece",
+        "id": "6fe42b3cd183d3de",
         "type": "tabs",
         "children": [
           {
-            "id": "59d3eb8e2e7a13c9",
+            "id": "ffaedca4cae24369",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Welcome.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "Welcome"
             }
           }
         ]
@@ -179,8 +186,19 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "59d3eb8e2e7a13c9",
+  "active": "ffaedca4cae24369",
   "lastOpenFiles": [
+    "差分方程的渐近行为.md",
+    "Scripts/Mathematica/折线逼近曲线.nb",
+    "Scripts/Mathematica/散点图和蛛网图.nb",
+    "Scripts/Mathematica/三次贝塞尔曲线逼近.nb",
+    "Scripts/Mathematica/三次贝塞尔弧长参数线性逼近.nb",
+    "Scripts/Mathematica/关于朗博W的估算.nb",
+    "Scripts/Mathematica/侧棱不平行的平行体是棱柱吗？.nb",
+    "Scripts/Mathematica/Smooth Step (Hermite Interpolation).nb",
+    "Scripts/Mathematica/Real and imaginary parts of the limits of imaginary numbers.nb",
+    "Scripts/Mathematica/Piecewise Functions vs. Absolute Values.nb",
+    "Scripts/Mathematica/PID控制动作曲线.nb",
     "技巧型工具/初等算子演算.md",
     "技巧型工具/等差混合等比数列.md",
     "技巧型工具/数值误差分析.md",
@@ -197,30 +215,18 @@
     "音乐理论探索邪想-10.1.jpg",
     "音乐理论探索邪想-14.1.jpg",
     "技巧型工具/Hermite 插值在极值点估计中的应用.md",
-    "技巧型工具/祖暅-帕普斯原理推论——广义直柱体体积公式.pdf",
     "技巧型工具/祖暅-帕普斯原理推论——广义直柱体体积公式.md",
     "技巧型工具/差分算子是多项式环上的左模.md",
-    "技巧型工具/初等算子演算v4.pdf",
     "技巧型工具/形式洛朗级数.md",
     "技巧型工具/源于线性代数的极值求解.md",
     "Complex Analysis/Cauchy's Integral Formula and Holomorphic Functions.md",
     "面向类型的英语语法/I. 前言.md",
     "面向类型的英语语法/III. 伴随结构.md",
     "面向类型的英语语法/II. 包含实体.md",
-    "面向类型的英语语法",
     "README.md",
-    "面向类型的英语语法",
     "Amor et solitudo tandem venit in nihilum.md",
-    "自由派音乐理论学习笔记.md",
     "抽象代数学习笔记/Galois 理论例题.png",
-    "技巧型工具/极值点偏移的隐函数解法.md",
-    "Scripts/chord_real_12EDO.wav",
-    "Scripts/chord_neat_fraction.wav",
-    "Untitled.base",
-    "范畴论基础/泛态射与伴随函子.pdf",
     "范畴论基础/泛态射与伴随函子-1.jpg",
-    "范畴论基础/泛态射与伴随函子-1.jpg.crdownload",
-    "范畴论基础/Yoneda 引理.pdf",
     "范畴论基础/Yoneda 引理-6.png",
     "范畴论基础/Yoneda 引理-5.png",
     "Yoneda 引理-4.jpg",

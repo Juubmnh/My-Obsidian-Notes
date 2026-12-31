@@ -1,0 +1,279 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 13.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       158,          7]
+NotebookDataLength[      9584,        269]
+NotebookOptionsPosition[      8637,        243]
+NotebookOutlinePosition[      9055,        260]
+CellTagsIndexPosition[      9012,        257]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell[BoxData[
+ RowBox[{"Solve", "[", 
+  RowBox[{
+   RowBox[{
+    FractionBox[
+     RowBox[{"y", "-", "y0"}], 
+     RowBox[{"y1", "-", "y0"}]], "==", 
+    FractionBox[
+     RowBox[{"x", "-", "x0"}], 
+     RowBox[{"x1", "-", "x0"}]]}], ",", "y"}], "]"}]], "Input",
+ CellChangeTimes->{{3.890632745085527*^9, 3.8906327998819933`*^9}, {
+  3.8906328347223015`*^9, 3.890632856549258*^9}},
+ CellLabel->"In[77]:=",ExpressionUUID->"1ea9016d-463d-4fa1-b569-82bf27ca49b5"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{"{", 
+   RowBox[{"y", "\[Rule]", 
+    FractionBox[
+     RowBox[{
+      RowBox[{"x", " ", "y0"}], "-", 
+      RowBox[{"x1", " ", "y0"}], "-", 
+      RowBox[{"x", " ", "y1"}], "+", 
+      RowBox[{"x0", " ", "y1"}]}], 
+     RowBox[{"x0", "-", "x1"}]]}], "}"}], "}"}]], "Output",
+ CellChangeTimes->{3.8906328568336906`*^9},
+ CellLabel->"Out[77]=",ExpressionUUID->"17cfcd73-6f15-495e-b4cb-321e31c09868"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"f", "[", "x_", "]"}], ":=", 
+  SuperscriptBox["x", "2"]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"F", "[", 
+   RowBox[{"x_", ",", "dx_"}], "]"}], ":=", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{"x", "-", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{"Ceiling", "[", 
+          FractionBox["x", "dx"], "]"}], " ", "-", "1"}], ")"}], "dx"}]}], 
+     ")"}], 
+    RowBox[{"f", "[", 
+     RowBox[{
+      RowBox[{"Ceiling", "[", 
+       FractionBox["x", "dx"], "]"}], " ", "dx"}], "]"}]}], "-", 
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{"x", "-", 
+      RowBox[{
+       RowBox[{"Ceiling", "[", 
+        FractionBox["x", "dx"], "]"}], " ", "dx"}]}], ")"}], 
+    RowBox[{"f", "[", 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"Ceiling", "[", 
+         FractionBox["x", "dx"], "]"}], "-", "1"}], ")"}], " ", "dx"}], 
+     "]"}]}]}]}], "\[IndentingNewLine]", 
+ RowBox[{"Manipulate", "[", 
+  RowBox[{
+   RowBox[{"Plot", "[", 
+    RowBox[{
+     RowBox[{"F", "[", 
+      RowBox[{"x", ",", "u"}], "]"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"x", ",", 
+       RowBox[{"-", "256"}], ",", "256"}], "}"}]}], "]"}], ",", 
+   RowBox[{"{", 
+    RowBox[{"u", ",", 
+     RowBox[{"-", "1024"}], ",", "1024"}], "}"}]}], "]"}]}], "Input",
+ CellChangeTimes->{{3.8906328611810355`*^9, 3.890633205828933*^9}, 
+   3.890633489514226*^9, {3.8906335420878315`*^9, 3.8906336174499235`*^9}, {
+   3.890633692604249*^9, 3.890633701123306*^9}, {3.8906337443111134`*^9, 
+   3.8906337594688187`*^9}},
+ CellLabel->
+  "In[168]:=",ExpressionUUID->"b505b485-a6b7-4306-b93c-86c641bfdda7"],
+
+Cell[BoxData[
+ TagBox[
+  StyleBox[
+   DynamicModuleBox[{$CellContext`u$$ = -1024, Typeset`show$$ = True, 
+    Typeset`bookmarkList$$ = {}, Typeset`bookmarkMode$$ = "Menu", 
+    Typeset`animator$$, Typeset`animvar$$ = 1, Typeset`name$$ = 
+    "\"\:65e0\:6807\:9898\"", Typeset`specs$$ = {{
+      Hold[$CellContext`u$$], -1024, 1024}}, Typeset`size$$ = {
+    360., {109., 113.87420196121226`}}, Typeset`update$$ = 0, 
+    Typeset`initDone$$, Typeset`skipInitDone$$ = True}, 
+    DynamicBox[Manipulate`ManipulateBoxes[
+     1, StandardForm, "Variables" :> {$CellContext`u$$ = -1024}, 
+      "ControllerVariables" :> {}, 
+      "OtherVariables" :> {
+       Typeset`show$$, Typeset`bookmarkList$$, Typeset`bookmarkMode$$, 
+        Typeset`animator$$, Typeset`animvar$$, Typeset`name$$, 
+        Typeset`specs$$, Typeset`size$$, Typeset`update$$, Typeset`initDone$$,
+         Typeset`skipInitDone$$}, "Body" :> Plot[
+        $CellContext`F[$CellContext`x, $CellContext`u$$], {$CellContext`x, \
+-256, 256}], "Specifications" :> {{$CellContext`u$$, -1024, 1024}}, 
+      "Options" :> {}, "DefaultOptions" :> {}],
+     ImageSizeCache->{410., {153.13403309800196`, 158.86596690199804`}},
+     SingleEvaluation->True],
+    Deinitialization:>None,
+    DynamicModuleValues:>{},
+    SynchronousInitialization->True,
+    UndoTrackedVariables:>{Typeset`show$$, Typeset`bookmarkMode$$},
+    UnsavedVariables:>{Typeset`initDone$$},
+    UntrackedVariables:>{Typeset`size$$}], "Manipulate",
+   Deployed->True,
+   StripOnInput->False],
+  Manipulate`InterpretManipulate[1]]], "Output",
+ CellChangeTimes->{
+  3.8906331657183557`*^9, {3.8906332036506844`*^9, 3.890633206169346*^9}, 
+   3.8906335586594486`*^9, 3.890633618420603*^9, 3.8906336496856656`*^9, 
+   3.8906337028682055`*^9, {3.8906337449316454`*^9, 3.8906337618419867`*^9}},
+ CellLabel->
+  "Out[170]=",ExpressionUUID->"373e7bb3-4313-442e-87e5-ab02b48a9de1"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"f", "[", "x_", "]"}], ":=", 
+  RowBox[{"Sin", "[", "x", "]"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"F", "[", 
+   RowBox[{"x_", ",", "dx_"}], "]"}], ":=", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{"x", "-", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{"Ceiling", "[", 
+          FractionBox["x", "dx"], "]"}], " ", "-", "1"}], ")"}], "dx"}]}], 
+     ")"}], 
+    RowBox[{"f", "[", 
+     RowBox[{
+      RowBox[{"Ceiling", "[", 
+       FractionBox["x", "dx"], "]"}], " ", "dx"}], "]"}]}], "-", 
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{"x", "-", 
+      RowBox[{
+       RowBox[{"Ceiling", "[", 
+        FractionBox["x", "dx"], "]"}], " ", "dx"}]}], ")"}], 
+    RowBox[{"f", "[", 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"Ceiling", "[", 
+         FractionBox["x", "dx"], "]"}], "-", "1"}], ")"}], " ", "dx"}], 
+     "]"}]}]}]}], "\[IndentingNewLine]", 
+ RowBox[{"Manipulate", "[", 
+  RowBox[{
+   RowBox[{"Plot", "[", 
+    RowBox[{
+     RowBox[{"F", "[", 
+      RowBox[{"x", ",", "u"}], "]"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"x", ",", 
+       RowBox[{
+        RowBox[{"-", "16"}], "Pi"}], ",", 
+       RowBox[{"16", "Pi"}]}], "}"}]}], "]"}], ",", 
+   RowBox[{"{", 
+    RowBox[{"u", ",", 
+     RowBox[{
+      RowBox[{"-", "16"}], "Pi"}], ",", 
+     RowBox[{"16", "Pi"}]}], "}"}]}], "]"}]}], "Input",
+ CellChangeTimes->{{3.8906332390407305`*^9, 3.8906332849045334`*^9}, {
+  3.8906334088778706`*^9, 3.8906334505789013`*^9}, {3.890633497105322*^9, 
+  3.8906335239289985`*^9}},
+ CellLabel->
+  "In[141]:=",ExpressionUUID->"5a0b46a0-247e-4410-aefd-adff58addf87"],
+
+Cell[BoxData[
+ TagBox[
+  StyleBox[
+   DynamicModuleBox[{$CellContext`u$$ = -50.26548245743669, Typeset`show$$ = 
+    True, Typeset`bookmarkList$$ = {}, Typeset`bookmarkMode$$ = "Menu", 
+    Typeset`animator$$, Typeset`animvar$$ = 1, Typeset`name$$ = 
+    "\"\:65e0\:6807\:9898\"", Typeset`specs$$ = {{
+      Hold[$CellContext`u$$], (-16) Pi, 16 Pi}}, Typeset`size$$ = {
+    360., {109., 113.87420196121221`}}, Typeset`update$$ = 0, 
+    Typeset`initDone$$, Typeset`skipInitDone$$ = True}, 
+    DynamicBox[Manipulate`ManipulateBoxes[
+     1, StandardForm, "Variables" :> {$CellContext`u$$ = (-16) Pi}, 
+      "ControllerVariables" :> {}, 
+      "OtherVariables" :> {
+       Typeset`show$$, Typeset`bookmarkList$$, Typeset`bookmarkMode$$, 
+        Typeset`animator$$, Typeset`animvar$$, Typeset`name$$, 
+        Typeset`specs$$, Typeset`size$$, Typeset`update$$, Typeset`initDone$$,
+         Typeset`skipInitDone$$}, "Body" :> Plot[
+        $CellContext`F[$CellContext`x, $CellContext`u$$], {$CellContext`x, \
+(-16) Pi, 16 Pi}], "Specifications" :> {{$CellContext`u$$, (-16) Pi, 16 Pi}}, 
+      "Options" :> {}, "DefaultOptions" :> {}],
+     ImageSizeCache->{410., {153.13403309800196`, 158.86596690199804`}},
+     SingleEvaluation->True],
+    Deinitialization:>None,
+    DynamicModuleValues:>{},
+    SynchronousInitialization->True,
+    UndoTrackedVariables:>{Typeset`show$$, Typeset`bookmarkMode$$},
+    UnsavedVariables:>{Typeset`initDone$$},
+    UntrackedVariables:>{Typeset`size$$}], "Manipulate",
+   Deployed->True,
+   StripOnInput->False],
+  Manipulate`InterpretManipulate[1]]], "Output",
+ CellChangeTimes->{{3.890633228999422*^9, 3.8906332852449193`*^9}, {
+  3.8906334311721067`*^9, 3.8906334512334547`*^9}, {3.8906335139753523`*^9, 
+  3.8906335245543904`*^9}},
+ CellLabel->
+  "Out[143]=",ExpressionUUID->"0691f473-8b31-4e49-955b-ac3e837dadc9"]
+}, Open  ]]
+},
+WindowSize->{569.25, 624.75},
+WindowMargins->{{333, Automatic}, {21, Automatic}},
+FrontEndVersion->"13.0 for Microsoft Windows (64-bit) (2022\:5e742\:67084\
+\:65e5)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"4df452d8-b7e1-4e75-b926-073afb5f76d3"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[580, 22, 460, 12, 62, "Input",ExpressionUUID->"1ea9016d-463d-4fa1-b569-82bf27ca49b5"],
+Cell[1043, 36, 437, 12, 48, "Output",ExpressionUUID->"17cfcd73-6f15-495e-b4cb-321e31c09868"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[1517, 53, 1649, 51, 166, "Input",ExpressionUUID->"b505b485-a6b7-4306-b93c-86c641bfdda7"],
+Cell[3169, 106, 1893, 37, 331, "Output",ExpressionUUID->"373e7bb3-4313-442e-87e5-ab02b48a9de1"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[5099, 148, 1669, 54, 183, "Input",ExpressionUUID->"5a0b46a0-247e-4410-aefd-adff58addf87"],
+Cell[6771, 204, 1850, 36, 331, "Output",ExpressionUUID->"0691f473-8b31-4e49-955b-ac3e837dadc9"]
+}, Open  ]]
+}
+]
+*)
+
+(* End of internal cache information *)
+
