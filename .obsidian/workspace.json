@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "6fe42b3cd183d3de",
+        "id": "045dad9e446a15e4",
         "type": "tabs",
         "children": [
           {
-            "id": "ffaedca4cae24369",
+            "id": "201ff6a68cf28247",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Welcome.md",
+                "file": "技巧型工具/祖暅-帕普斯原理推论——广义直柱体体积公式.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,28 +21,10 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Welcome"
-            }
-          },
-          {
-            "id": "341117816aa7018e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "技巧型工具/自指泰勒不等式.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "自指泰勒不等式"
+              "title": "祖暅-帕普斯原理推论——广义直柱体体积公式"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -204,8 +186,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "63cdf8414002e804",
+  "active": "201ff6a68cf28247",
   "lastOpenFiles": [
+    "技巧型工具/Elementary Mathematical Methods.md",
+    "技巧型工具/祖暅-帕普斯原理推论——广义直柱体体积公式.md",
+    "技巧型工具/祖暅-帕普斯原理推论——广义直柱体体积公式.pdf",
     "Welcome.md",
     "技巧型工具/自指泰勒不等式.md",
     "差分方程的渐近行为.md",
@@ -218,14 +203,12 @@
     "Scripts/Mathematica/Smooth Step (Hermite Interpolation).nb",
     "Scripts/Mathematica/Real and imaginary parts of the limits of imaginary numbers.nb",
     "Scripts/Mathematica/Piecewise Functions vs. Absolute Values.nb",
-    "Scripts/Mathematica/PID控制动作曲线.nb",
     "技巧型工具/初等算子演算.md",
     "技巧型工具/等差混合等比数列.md",
     "技巧型工具/数值误差分析.md",
     "技巧型工具/差分方程与动力系统.md",
     "技巧型工具/正交投影的水平偏转角.md",
     "一些积分的计算.md",
-    "技巧型工具/Elementary Mathematical Methods.md",
     "技巧型工具/未命名.md",
     "技巧型工具/常见积分方法.md",
     "技巧型工具/初等数论杂谈.md",
@@ -235,7 +218,6 @@
     "音乐理论探索邪想-10.1.jpg",
     "音乐理论探索邪想-14.1.jpg",
     "技巧型工具/Hermite 插值在极值点估计中的应用.md",
-    "技巧型工具/祖暅-帕普斯原理推论——广义直柱体体积公式.md",
     "技巧型工具/差分算子是多项式环上的左模.md",
     "技巧型工具/形式洛朗级数.md",
     "技巧型工具/源于线性代数的极值求解.md",
@@ -243,7 +225,6 @@
     "面向类型的英语语法/I. 前言.md",
     "面向类型的英语语法/III. 伴随结构.md",
     "面向类型的英语语法/II. 包含实体.md",
-    "README.md",
     "抽象代数学习笔记/Galois 理论例题.png",
     "范畴论基础/泛态射与伴随函子-1.jpg",
     "范畴论基础/Yoneda 引理-6.png",
